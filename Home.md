@@ -1,4 +1,5 @@
-# Rent-Cap
+# Rent-Cap.info
+> a resource for understanding California's Tenant Protection Act of 2019
 
 ### What people will use Rent-Cap for
 
