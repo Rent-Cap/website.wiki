@@ -15,7 +15,8 @@ Table of Contents: Optionally, include a table of contents in order to allow oth
 
 Description: A description of your project follows. A good description is clear, short, and to the point. Describe the importance of your project, and what it does.
 What Rent-Cap is, what it does
-Rent-Cap is a website providing 
+Coming into effect January 2020, the Tenant Protection Act will place new limits on rent increases and arbitrary evictions across California. Rent-Cap will serve as an important web tool / resource for tenants to access  personalized and reliable information about who is protected and how much their rent can increase under the new law. 
+
 It's structure/format, more in-depth
 Being built with civic hack and techequity collaborative (links).
 
