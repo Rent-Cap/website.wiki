@@ -1,19 +1,23 @@
 # RentCap
-> a web tool and resource for tenants trying to understand how the Tenant Protection Act will affect them
+> website serving as a tool and resource for tenants trying to understand how the **Tenant Protection Act** will affect them
 
 ## Table of Contents
 - [Overview](#overview)
   - [Quick Summary](#quick-summary)
 
-## Overview
+## Project Overview
 
-Coming into effect statewide in January 2020, the ****California Tenant Protection Act**** will place new limits on rent increases and arbitrary evictions. Most corporate-owned residential properties in California that are at least 15 years old will be subject to a 5-10% rent cap and require a ‘just cause’ for eviction. In addition, this law will roll back any rent increases enacted after March 15th, 2019 that were above the rent cap.
+Coming into effect statewide in January 2020, the ****California Tenant Protection Act****, also known as AB 1482, will place new limits on rent increases and arbitrary evictions. Most corporate-owned residential properties in California that are at least 15 years old will be subject to a 5-10% rent cap and require a ‘just cause’ for eviction. In addition, this law will roll back any rent increases enacted after March 15th, 2019 that were above the rent cap.
 
-What rentcap does
+### Purpose
+We are building [**RentCap**](https://rentcap.info/) to serve as an important web tool / resource for tenants to access  personalized and reliable information about who is protected and how much their rent can increase under the new law. 
+It will:
+* Give tenants the ability to self-enforce their rights under AB 1482 by offering this web tool as a resource that can provide clarity on eligibility, rent rollback qualification, and rent increases.
+* Be an easily accessible resource that allows more people to be served. Organizers and community groups can disseminate the web tool without relying on overburdened legal aid attorneys.
 
-To understand how these changes can affect them, tenants can access [RentCap](https://rentcap.info/). Rent-Cap will serve as an important web tool / resource for tenants to access  personalized and reliable information about who is protected and how much their rent can increase under the new law. 
 
 
+Quick Summary
 It's structure/format, more in-depth
 Being built with civic hack and techequity collaborative (links).
 
