@@ -7,7 +7,7 @@
 
 ## Overview
 
-Coming into effect statewide in January 2020, the Tenant Protection Act will place new limits on rent increases and arbitrary evictions. Most corporate-owned residential properties in California that are at least 15 years old will be subject to a 5-10% rent cap and require a ‘just cause’ for eviction. In addition, this law will roll back any rent increases enacted after March 15th, 2019 that were above the rent cap.
+Coming into effect statewide in January 2020, the ****California Tenant Protection Act**** will place new limits on rent increases and arbitrary evictions. Most corporate-owned residential properties in California that are at least 15 years old will be subject to a 5-10% rent cap and require a ‘just cause’ for eviction. In addition, this law will roll back any rent increases enacted after March 15th, 2019 that were above the rent cap.
 
 What rentcap does
 
