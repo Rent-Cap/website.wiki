@@ -1,0 +1,19 @@
+# Rent-Cap
+
+### What people will use Rent-Cap for
+
+For answering the following questions:
+
+* Am I eligible for rent control?
+* How much will my rent be / go up? (calculate their rent and/or rent increase)
+* Will I get a "rollback", and how much is it?
+* What are my tenant rights?
+
+They can also:
+* read information or be directed to other useful resources
+* access a version of the rent-cap website in either English, Spanish, or Chinese
+
+
+
+
+
