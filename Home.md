@@ -1,6 +1,10 @@
 # Rent-Cap
 > a web tool and resource for tenants trying to understand how the Tenant Protection Act will affect them
 
+### Background
+The Tenant Protection Act of 2019 is a statewide  tenant protection signed into law this year in California. It will place limits on rent increases and prevent arbitrary evictions.build a web tool that can provide tenants personalized and reliable information about who is protected and how much their rent can increase under the new law. 
+When the Tenant Protection Act goes into effect on January 1st, 2020, most corporate-owned residential properties in California that are at least 15 years old will be subject to a 5-10% rent cap and require a ‘just cause’ for eviction. In addition, this law will roll back any rent increases enacted after March 15th, 2019 that were above the rent cap.
+
 
 Table of Contents: Optionally, include a table of contents in order to allow other people to quickly navigate especially long or detailed READMEs.
 ## Table of Contents
@@ -11,7 +15,7 @@ Table of Contents: Optionally, include a table of contents in order to allow oth
 
 Description: A description of your project follows. A good description is clear, short, and to the point. Describe the importance of your project, and what it does.
 What Rent-Cap is, what it does
-
+Rent-Cap is a website providing 
 It's structure/format, more in-depth
 Being built with civic hack and techequity collaborative (links).
 
