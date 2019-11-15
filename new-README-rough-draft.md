@@ -8,6 +8,24 @@
 -Contributors
 - License
 
+## Get Involved 
+
+Our project is open-source and under active development, so please get in touch with us and contribute! We have all kinds of ways to contribute, from Copywriting to UX, as well as Front and Back-end development.
+
+First steps:
+
+* Join our slack channel
+
+  * First join the [sfbrigade workspace](https://sfbrigade.slack.com/),
+  * then search for the #rent-cap [channel](https://sfbrigade.slack.com/archives/CNL89CR8U)
+
+* Come find us at the weekly [Code for SF Meetup](https://www.meetup.com/Code-for-San-Francisco-Civic-Hack-Night/)
+* Visit our [project wiki](https://github.com/Rent-Cap/website/wiki) to find relevant information and resources
+* Take a look at at our [project board](https://github.com/Rent-Cap/website/projects/1) or our [list of issues](https://github.com/Rent-Cap/website/issues) to get started!
+
+You can also get in touch with [kylpeacock@gmail.com](mailto:kylpeacock@gmail.com) for more info, or come find us at the weekly !
+
+
 ## Project Overview
 <details>
   <summary>Background</summary>
@@ -28,23 +46,6 @@ Quick Summary
 It's structure/format, more in-depth
 This project was started during the 2019 National Day of Civic Hacking through the [Code for SF](https://codeforsanfrancisco.org/) brigade. We've joined forces with [TechEquity](https://techequitycollaborative.org/) to collaborate to make RentCap happen!
 
-
-## Get Involved 
-
-Our project is open-source and under active development, so please get in touch with us and contribute! We have all kinds of ways to contribute, from Copywriting to UX, as well as Front and Back-end development.
-
-First steps:
-
-* Join our slack channel
-
-  * First join the [sfbrigade workspace](https://sfbrigade.slack.com/),
-  * then search for the #rent-cap [channel](https://sfbrigade.slack.com/archives/CNL89CR8U)
-
-* Come find us at the weekly [Code for SF Meetup](https://www.meetup.com/Code-for-San-Francisco-Civic-Hack-Night/)
-* Visit our [project wiki](https://github.com/Rent-Cap/website/wiki) to find relevant information and resources
-* Take a look at at our [project board](https://github.com/Rent-Cap/website/projects/1) or our [list of issues](https://github.com/Rent-Cap/website/issues) to get started!
-
-You can also get in touch with [kylpeacock@gmail.com](mailto:kylpeacock@gmail.com) for more info, or come find us at the weekly !
 
 
 ## Installation: 
