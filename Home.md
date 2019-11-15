@@ -3,7 +3,10 @@
 
 ## Table of Contents
 - [Overview](#overview)
-  - [Quick Summary](#quick-summary)
+  - [Summary](#quick-summary)
+- Get Involved
+-Contributors
+- License
 
 ## Project Overview
 <details>
@@ -43,8 +46,8 @@ First steps:
   * then search for the #rent-cap [channel](https://sfbrigade.slack.com/archives/CNL89CR8U)
 
 * Come find us at the weekly [Code for SF Meetup](https://www.meetup.com/Code-for-San-Francisco-Civic-Hack-Night/)
-
-* Visit our [project board](https://github.com/Rent-Cap/website/projects/1) or our [list of issues](https://github.com/Rent-Cap/website/issues) to get started!
+* Visit our [project wiki](https://github.com/Rent-Cap/website/wiki) to find relevant information and resources
+* Take a look at at our [project board](https://github.com/Rent-Cap/website/projects/1) or our [list of issues](https://github.com/Rent-Cap/website/issues) to get started!
 
 You can also get in touch with [kylpeacock@gmail.com](mailto:kylpeacock@gmail.com) for more info, or come find us at the weekly !
 
