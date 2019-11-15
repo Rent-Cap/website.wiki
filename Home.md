@@ -26,7 +26,7 @@ Here is the [Product Brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5C
 
 Front End | Back End | Deployment
 ------------ | ------------- | -------------
-React | None | Netflify
+React | None | Netlify
 Gatsby | | 
 
 Description: (ask Kyle for a coherent description of how our tech stack works)
