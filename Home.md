@@ -48,7 +48,6 @@ First steps:
 
 You can also get in touch with [kylpeacock@gmail.com](mailto:kylpeacock@gmail.com) for more info, or come find us at the weekly !
 
-Add Contribution Guidelines
 
 ## Installation: 
 Installation is the next section in an effective README. Tell other users how to install your project locally. Optionally, include a gif to make the process even more clear for other people.
