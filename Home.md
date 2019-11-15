@@ -31,6 +31,26 @@ Gatsby | |
 
 Description: (ask Kyle for a coherent description of how our tech stack works)
 
+## Features
+
+Deliverables
+
+This project will require the following deliverables:
+
+- [ ] Responsive and mobile-friendly website that will be accessible on any smart device
+- [ ] Flowchart-style survey that determines a tenant’s eligibility for rent cap and eviction protection. Eligibility will require all of the following:
+Building has to be at least 15 years old
+If the unit is a single-family home (not a multi-family property), it must be owned by a corporation, real estate investment trust (REIT), or an LLC in which at least one member is a corporation
+Building is not an affordable housing unit or a dormitory connected to any higher education institutions
+Building is not a duplex where the owner of the duplex lived and will continue to live in the other unit at the beginning of the tenant’s tenancy
+- [ ] Calculator that determines whether a tenant is entitled to a rent rollback and refund. This will be based on their rent on March 15th, 2019, any rent increase(s) since March 15th, current rent, city, and regional CPI.
+- [ ] Calculator that determines the amount a tenant’s rent can legally increase after January 1st, 2020. This will be based on their current rent, city, and regional CPI.
+- [ ] Tooltip/description that points to local city rent control ordinances outside of this bill.
+- [ ] Multi-lingual website accessibility with languages in English, Spanish, and Chinese.
+- [ ] ‘About Us’ section that highlights who is responsible for the site and who endorses it.
+- [ ] ‘Resources’ section that provides contact information for legal services and template letters that tenants can download and send to their landlords to enforce their rights.
+
+
 ## Some general stuff to put on this page
 What are the programming languages, from frontend to backend?
 
