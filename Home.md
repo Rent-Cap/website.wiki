@@ -36,8 +36,6 @@ This project was started during the 2019 National Day of Civic Hacking through t
 
 Our project is open-source and under active development, so please get in touch with us and contribute! We have all kinds of ways to contribute, from Copywriting to UX, as well as Front and Back-end development.
 
-Go here [Link with detailed instructions]. Link will include Installation /Usage/ More about MVP/Userstories/Wireframes/all other resources for development
-
 First steps:
 
 * Join our slack channel
