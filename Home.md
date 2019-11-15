@@ -16,7 +16,7 @@ Here is the [Product Brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5C
 5) Consumer Price Index charts: [CitiesTable1](https://www.dir.ca.gov/OPRL/CPI/PresentCCPI.PDF), [CitiesTable2](https://www.bls.gov/regions/west/data/cpi_tables.pdf), [SanFrancisco](https://www.bls.gov/regions/west/news-release/consumerpriceindex_sanfrancisco.htm)
 6) The rentcap [Website](https://rentcap.info/)
 7) Carmen Tang's [website](https://carmentang.github.io/tenant-protection/) for reference
-8) [Calculator ](https://jscalc.io/calc/bJxlOG4m1eenMGVk)
+8) Carmen's [Calculator ](https://jscalc.io/calc/bJxlOG4m1eenMGVk)
 9) An English-Spanish [Translation](https://docs.google.com/spreadsheets/d/1bVdtMtY1DGTIk761_wugqp_e7L2yAwiQXYRZPBySpH8/edit#gid=0) doc
 10) TechEquity's [article](https://medium.com/techequity-collaborative/we-made-history-6077004d46eb) on Medium website about helping get bill passed
 11) [Flowchart Questions](https://docs.google.com/document/d/11NJW-BPeJjaTaa7sfH_7ot3lmwAKQCLxKOmGgzsSZC4/edit)
