@@ -1,7 +1,7 @@
 # Welcome to the RentCap Wiki
 
-Needs to be organized
-Here are some relevant resources and information, especially for contributors
+Needs to be organized! 
+Here are some relevant resources and information. Please add more as you see fit.
 
 
 
