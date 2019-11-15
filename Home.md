@@ -34,6 +34,13 @@ Larger projects often have sections on contributing to their project, in which c
 
 Go here [Link with detailed instructions]. Link will include Installation /Usage/ More about MVP/Userstories/Wireframes/all other resources for development
 
+First steps:
+
+* Join our slack channel
+
+First join the [sfbrigade workspace](https://sfbrigade.slack.com/)
+Then search for the #rent-cap [channel](https://sfbrigade.slack.com/archives/CNL89CR8U)
+
 ## Installation: 
 Installation is the next section in an effective README. Tell other users how to install your project locally. Optionally, include a gif to make the process even more clear for other people.
 
