@@ -26,7 +26,7 @@ It will:
 
 Quick Summary
 It's structure/format, more in-depth
-Being built with civic hack and techequity collaborative (links).
+This project was started during the 2019 National Day of Civic Hacking through the [Code for SF](https://codeforsanfrancisco.org/) brigade. We've joined forces with [TechEquity](https://techequitycollaborative.org/) to collaborate to make RentCap happen!
 
 
 ## Get Involved 
@@ -38,8 +38,11 @@ First steps:
 
 * Join our slack channel
 
-First join the [sfbrigade workspace](https://sfbrigade.slack.com/)
-Then search for the #rent-cap [channel](https://sfbrigade.slack.com/archives/CNL89CR8U)
+  * First join the [sfbrigade workspace](https://sfbrigade.slack.com/),
+  * then search for the #rent-cap [channel](https://sfbrigade.slack.com/archives/CNL89CR8U)
+
+* 
+
 
 ## Installation: 
 Installation is the next section in an effective README. Tell other users how to install your project locally. Optionally, include a gif to make the process even more clear for other people.
