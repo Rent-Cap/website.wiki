@@ -1,6 +1,8 @@
 # Welcome to the RentCap Wiki
 
+Needs to be organized
 Here are some relevant resources and information, especially for contributors
+
 
 
 ## Project Planning Reference Stuff
@@ -27,6 +29,21 @@ React | None | Netflify
 Gatsby | | 
 
 Description: (ask Kyle for a coherent description of how our tech stack works)
+
+## Some general stuff to put on this page
+What are the programming languages, from frontend to backend?
+
+How can necessary languages and frameworks be installed?
+
+Which services are used for hosting, monitoring, DNS, etc?
+
+What’s the suggested text editor and operating system for new devs?
+
+How does a new developer clone the repo onto their computer?
+
+What are the different environments (test, staging, production, etc)?
+
+Are there syntax preferences for the project’s chosen language (if so, include a style guide)?
 
 ### What people will use Rent-Cap for
 For answering the following questions:
