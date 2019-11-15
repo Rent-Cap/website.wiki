@@ -36,7 +36,10 @@ Go here [Link with detailed instructions]. Link will include Installation /Usage
  Include a section for credits in order to highlight and link to the authors of your project.
 
 ## License: 
-Finally, include a section for the license of your project. For more information on choosing a license, check out GitHub’s licensing guide!
+Put something here like this:
+Copyright (C) 2017-2019 RentCap
+Creative Commons License Web Monitoring documentation in this repository is licensed under a [ Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) See the [LICENSE] file for details. (make a relative link to LICENSE.md file)
+
 
 Your README should contain only the necessary information for developers to get started using and contributing to your project. Longer documentation is best suited for wikis, outlined below.
 
