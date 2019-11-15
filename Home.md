@@ -3,7 +3,7 @@
 Here are some relevant resources and information, especially for contributors
 
 
-## Project Planning Reference
+## Project Planning Reference Stuff
 
 Here is the [Product Brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5CH1N4v_ZLN88NqiabZvtQQ8rcBOw/edit) for RentCap
 
@@ -12,10 +12,19 @@ Here is the [Product Brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5C
 3) [User Flow Description](https://docs.google.com/document/d/1IcFjxBmZRbTheXbnGTMHMFiG3NOe_ffL3XWnMZnB-4E/edit)
 4) [Product brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5CH1N4v_ZLN88NqiabZvtQQ8rcBOw/edit)
 5) Consumer Price Index charts: [CitiesTable1](https://www.dir.ca.gov/OPRL/CPI/PresentCCPI.PDF), [CitiesTable2](https://www.bls.gov/regions/west/data/cpi_tables.pdf), [SanFrancisco](https://www.bls.gov/regions/west/news-release/consumerpriceindex_sanfrancisco.htm)
-6) [Website](https://rentcap.info/)
-7) [Carmen Tang's website for reference](https://carmentang.github.io/tenant-protection/)
+6) The rentcap [Website](https://rentcap.info/)
+7) Carmen Tang's[website](https://carmentang.github.io/tenant-protection/) for reference
 8) [Calculator ](https://jscalc.io/calc/bJxlOG4m1eenMGVk)
+9) An English-Spanish [Translation](https://docs.google.com/spreadsheets/d/1bVdtMtY1DGTIk761_wugqp_e7L2yAwiQXYRZPBySpH8/edit#gid=0) doc
+10) TechEquity's [article](https://medium.com/techequity-collaborative/we-made-history-6077004d46eb) on Medium website about helping get bill passed
+## Tech Stack
 
+Front End | Back End | Deployment
+------------ | ------------- | -------------
+React | None | Netflify
+Gatsby | | 
+
+Description: (ask Kyle for a coherent description of how our tech stack works)
 
 ### What people will use Rent-Cap for
 For answering the following questions:
