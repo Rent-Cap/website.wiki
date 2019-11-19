@@ -12,7 +12,7 @@
 
 Our project is open-source and under active development, so please get in touch with us and contribute! We have all kinds of ways to contribute, from Copywriting to UX, as well as Front and Back-end development.
 
-**First steps:**
+### First steps:
 
 * Join our slack channel
 
@@ -24,7 +24,7 @@ Our project is open-source and under active development, so please get in touch 
 * Take a look at at our [project board](https://github.com/Rent-Cap/website/projects/1) or our [list of issues](https://github.com/Rent-Cap/website/issues) to get started!
 
 You can also get in touch with [kylpeacock@gmail.com](mailto:kylpeacock@gmail.com) for more info, or come find us at the weekly !
-##### _ Who works on this project?_
+####  Who works on this project?
 This project was started during the 2019 National Day of Civic Hacking through the [Code for SF](https://codeforsanfrancisco.org/) brigade. We've joined forces with [TechEquity](https://techequitycollaborative.org/) to make RentCap happen!
 
 
