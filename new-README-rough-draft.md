@@ -12,12 +12,12 @@
 
 Our project is open-source and under active development, so please get in touch with us and contribute! We have all kinds of ways to contribute, from Copywriting to UX, as well as Front and Back-end development.
 
-First steps:
+**First steps:**
 
 * Join our slack channel
 
   * First join the [sfbrigade workspace](https://sfbrigade.slack.com/),
-  * then search for the #rent-cap [channel](https://sfbrigade.slack.com/archives/CNL89CR8U)
+  * Then search for the #rent-cap [channel](https://sfbrigade.slack.com/archives/CNL89CR8U)
 
 * Come find us at the weekly [Code for SF Meetup](https://www.meetup.com/Code-for-San-Francisco-Civic-Hack-Night/)
 * Visit our [project wiki](https://github.com/Rent-Cap/website/wiki) to find relevant information and resources
