@@ -5,9 +5,10 @@ Here are some relevant resources and information. Please add more as needed...My
 
 
 
-## Project Planning Reference Stuff
+## Project Materials
 
 Here is the [Product Brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5CH1N4v_ZLN88NqiabZvtQQ8rcBOw/edit) for RentCap
+
 
 1) Design files (I believe Kyle has them)
 2) [Original Wireframes with Flow Diagram ](https://www.figma.com/file/VVJ6GIMBJajFLRJDROFDXm/Rent-Cap?node-id=0%3A1)
@@ -77,6 +78,3 @@ For answering the following questions:
 They can also:
 * read information or be directed to other useful resources
 * access a version of the rent-cap website in either English, Spanish, or Chinese
-
-### MVP
- Assembly Bill 14 will take effect January 1st, 2020.
