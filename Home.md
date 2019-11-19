@@ -49,6 +49,7 @@ Building is not a duplex where the owner of the duplex lived and will continue t
 - [ ] ‘About Us’ section that highlights who is responsible for the site and who endorses it.
 - [ ] ‘Resources’ section that provides contact information for legal services and template letters that tenants can download and send to their landlords to enforce their rights.
 
+## Getting Started
 
 ## Some general stuff to put on this page
 What are the programming languages, from frontend to backend?
