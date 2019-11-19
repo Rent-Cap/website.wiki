@@ -1,19 +1,18 @@
 # Welcome to the RentCap Wiki
 
-Needs to be organized! 
-Here are some relevant resources and information. Please add more as needed...My aim is to use this as centralized place to organize ourselves and keep handy info and links
+
+Here are some relevant resources and information for the RentCap website. Use this as centralized place to keep project materials, handy information, and links.
 
 
 
 ## Project Materials
 
-Here is the [Product Brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5CH1N4v_ZLN88NqiabZvtQQ8rcBOw/edit) for RentCap
-
-
-1) Design files (I believe Kyle has them)
-2) [Original Wireframes with Flow Diagram ](https://www.figma.com/file/VVJ6GIMBJajFLRJDROFDXm/Rent-Cap?node-id=0%3A1)
-3) [User Flow Description](https://docs.google.com/document/d/1IcFjxBmZRbTheXbnGTMHMFiG3NOe_ffL3XWnMZnB-4E/edit)
-4) [Product brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5CH1N4v_ZLN88NqiabZvtQQ8rcBOw/edit)
+#### Basic Planning
+- [Product Brief](https://docs.google.com/document/d/1j8Qc5uG7yYAvhF5CH1N4v_ZLN88NqiabZvtQQ8rcBOw/edit) for RentCap
+- Design files (I believe Kyle has them)
+- [Original Wireframes with Flow Diagram ](https://www.figma.com/file/VVJ6GIMBJajFLRJDROFDXm/Rent-Cap?node-id=0%3A1)
+- [User Flow Description](https://docs.google.com/document/d/1IcFjxBmZRbTheXbnGTMHMFiG3NOe_ffL3XWnMZnB-4E/edit)
+ 
 5) Consumer Price Index charts: [CitiesTable1](https://www.dir.ca.gov/OPRL/CPI/PresentCCPI.PDF), [CitiesTable2](https://www.bls.gov/regions/west/data/cpi_tables.pdf), [SanFrancisco](https://www.bls.gov/regions/west/news-release/consumerpriceindex_sanfrancisco.htm)
 6) The rentcap [Website](https://rentcap.info/)
 7) Carmen Tang's [website](https://carmentang.github.io/tenant-protection/) for reference
