@@ -1,7 +1,7 @@
 # Welcome to the RentCap Wiki
 
 
-Here are some relevant resources and information for the RentCap website. Use this as centralized place to keep project materials, handy information, and links.
+Here are some relevant resources and information for the RentCap [website](https://rentcap.info/). Use this as centralized place to keep project materials, handy information, and links.
 
 
 
@@ -14,7 +14,7 @@ Here are some relevant resources and information for the RentCap website. Use th
 - [User Flow Description](https://docs.google.com/document/d/1IcFjxBmZRbTheXbnGTMHMFiG3NOe_ffL3XWnMZnB-4E/edit)
  
 5) Consumer Price Index charts: [CitiesTable1](https://www.dir.ca.gov/OPRL/CPI/PresentCCPI.PDF), [CitiesTable2](https://www.bls.gov/regions/west/data/cpi_tables.pdf), [SanFrancisco](https://www.bls.gov/regions/west/news-release/consumerpriceindex_sanfrancisco.htm)
-6) The rentcap [Website](https://rentcap.info/)
+6) The rentcap 
 7) Carmen Tang's [website](https://carmentang.github.io/tenant-protection/) for reference
 8) Carmen's [Calculator ](https://jscalc.io/calc/bJxlOG4m1eenMGVk)
 9) An English-Spanish [Translation](https://docs.google.com/spreadsheets/d/1bVdtMtY1DGTIk761_wugqp_e7L2yAwiQXYRZPBySpH8/edit#gid=0) doc
