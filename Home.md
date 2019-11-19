@@ -1,4 +1,4 @@
-# Welcome to the RentCap Wiki
+# RentCap MVP
 
 
 Here are some relevant resources and information for the RentCap [website](https://rentcap.info/). Use this as centralized place to keep project materials, handy information, and links.
