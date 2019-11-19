@@ -45,13 +45,6 @@ You can also get in touch with [kylpeacock@gmail.com](mailto:kylpeacock@gmail.co
 This project was started during the 2019 National Day of Civic Hacking through the [Code for SF](https://codeforsanfrancisco.org/) brigade. We've joined forces with [TechEquity](https://techequitycollaborative.org/) to make RentCap happen!
 
 
-## Installation: 
-Installation is the next section in an effective README. Tell other users how to install your project locally. Optionally, include a gif to make the process even more clear for other people.
-
-## Usage: 
-The next section is usage, in which you instruct other people on how to use your project after they’ve installed it. This would also be a good place to include screenshots of your project in action.
-
-This project was started during the 2019 National Day of Civic Hacking through the [Code for SF](https://codeforsanfrancisco.org/) brigade. We recently joined forces with 
 
 
 
