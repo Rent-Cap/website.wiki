@@ -37,6 +37,7 @@ Coming into effect statewide in January 2020, the ****California Tenant Protecti
 
 ### Purpose
 We are building [**RentCap**](https://rentcap.info/) to serve as an important web tool / resource for tenants to access  personalized and reliable information about who is protected by the **California Tenant Protection Act** (AB 1482) and how much their rent can increase under the new law. 
+
 It will:
 * Help tenants self-enforce their rights under AB 1482 by offering this web tool as a resource that can provide clarity on eligibility, rent rollback qualification, and rent increases.
 * Be an easily accessible resource that allows more people to be served. 
