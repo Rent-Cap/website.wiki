@@ -25,6 +25,8 @@ First steps:
 
 You can also get in touch with [kylpeacock@gmail.com](mailto:kylpeacock@gmail.com) for more info, or come find us at the weekly !
 
+This project was started during the 2019 National Day of Civic Hacking through the [Code for SF](https://codeforsanfrancisco.org/) brigade. We've joined forces with [TechEquity](https://techequitycollaborative.org/) to make RentCap happen!
+
 
 ## Project Overview
 <details>
@@ -45,7 +47,7 @@ It will:
 
 Quick Summary
 It's structure/format, more in-depth
-This project was started during the 2019 National Day of Civic Hacking through the [Code for SF](https://codeforsanfrancisco.org/) brigade. We've joined forces with [TechEquity](https://techequitycollaborative.org/) to collaborate to make RentCap happen!
+This project was started during the 2019 National Day of Civic Hacking through the [Code for SF](https://codeforsanfrancisco.org/) brigade. We've joined forces with [TechEquity](https://techequitycollaborative.org/) to make RentCap happen!
 
 
 
