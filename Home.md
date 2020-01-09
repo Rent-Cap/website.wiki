@@ -1,10 +1,14 @@
 # RentCap MVP
 
+Welcome to RentCap!
+This project is an effort to help Californians figure out whether the Tenant Protection Act of 2019 will protect them from excessive rent increases.
 
-Here are some relevant resources and information for the RentCap [website](https://rentcap.info/). Use this as centralized place to keep project materials, handy information, and links.
+Most renters will be affected, but our goal is to help them answer that question using publically available data based on their address.
 
+Check out our [website](https://tenantprotections.org)!
 
-
+[Text of the Bill](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB1482)
+and [more about it](https://www.latimes.com/california/story/2019-08-30/california-rent-increases-cap-newsom-housing-crisis)
 ## Project Materials
 
 #### Basic Planning
@@ -22,32 +26,14 @@ Here are some relevant resources and information for the RentCap [website](https
 12) Kyle's [Calculator Wireframe](https://xd.adobe.com/view/b3be7a1f-5f09-43d7-5b82-6b3e7e65ef41-c58f/?fullscreen&hints=off)
 
 ## Tech Stack
+RentCap is built in React and statically hosted on Netlify.
 
 Front End | Back End | Deployment
 ------------ | ------------- | -------------
 React | None | Netlify
 Gatsby | | 
 
-Description: (ask Kyle for a coherent description of how our tech stack works)
-
 ## Features
-
-Deliverables
-
-This project will require the following deliverables:
-
-- [ ] Responsive and mobile-friendly website that will be accessible on any smart device
-- [ ] Flowchart-style survey that determines a tenant’s eligibility for rent cap and eviction protection. Eligibility will require all of the following:
-Building has to be at least 15 years old
-If the unit is a single-family home (not a multi-family property), it must be owned by a corporation, real estate investment trust (REIT), or an LLC in which at least one member is a corporation
-Building is not an affordable housing unit or a dormitory connected to any higher education institutions
-Building is not a duplex where the owner of the duplex lived and will continue to live in the other unit at the beginning of the tenant’s tenancy
-- [ ] Calculator that determines whether a tenant is entitled to a rent rollback and refund. This will be based on their rent on March 15th, 2019, any rent increase(s) since March 15th, current rent, city, and regional CPI.
-- [ ] Calculator that determines the amount a tenant’s rent can legally increase after January 1st, 2020. This will be based on their current rent, city, and regional CPI.
-- [ ] Tooltip/description that points to local city rent control ordinances outside of this bill.
-- [ ] Multi-lingual website accessibility with languages in English, Spanish, and Chinese.
-- [ ] ‘About Us’ section that highlights who is responsible for the site and who endorses it.
-- [ ] ‘Resources’ section that provides contact information for legal services and template letters that tenants can download and send to their landlords to enforce their rights.
 
 ## Getting Started
 
